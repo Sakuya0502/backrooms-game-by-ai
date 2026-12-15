@@ -1,0 +1,6 @@
+{
+  "name": "The Backrooms: Fandom Archive 3D",
+  "description": "A first-person 3D Backrooms survival game faithful to the Fandom Wiki across 34 iconic levels, featuring entity AI, inventory management, toggleable VHS camcorder visuals, God Mode, and exit guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
